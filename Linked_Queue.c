@@ -56,18 +56,18 @@ int dequeue(void)
 }
 int main(void)
 {
-	// µ¥ÀÌÅÍ »ğÀÔ
+	// ë°ì´í„° ì‚½ì…
 	enqueue(10);
 	enqueue(20);
 	enqueue(30);
 
-	// µ¥ÀÌÅÍ ÃßÃâ ¹× Ãâ·Â
-	printf("²¨³½ µ¥ÀÌÅÍ: %d\n", dequeue()); // 10
-	printf("²¨³½ µ¥ÀÌÅÍ: %d\n", dequeue()); // 20
-	printf("²¨³½ µ¥ÀÌÅÍ: %d\n", dequeue()); // 30
+	// ë°ì´í„° ì¶”ì¶œ ë° ì¶œë ¥
+	printf("êº¼ë‚¸ ë°ì´í„°: %d\n", dequeue()); // 10
+	printf("êº¼ë‚¸ ë°ì´í„°: %d\n", dequeue()); // 20
+	printf("êº¼ë‚¸ ë°ì´í„°: %d\n", dequeue()); // 30
 
-	// Å¥°¡ ¿ÏÀüÈ÷ ºñ¾îÀÖ´Â »óÅÂ¿¡¼­ dequeue ½Ãµµ
-	printf("²¨³½ µ¥ÀÌÅÍ: %d\n", dequeue()); // Underflow Ãâ·Â ÈÄ ÇÁ·Î±×·¥ Á¾·á
+	// íê°€ ì™„ì „íˆ ë¹„ì–´ìˆëŠ” ìƒíƒœì—ì„œ dequeue ì‹œë„
+	printf("êº¼ë‚¸ ë°ì´í„°: %d\n", dequeue()); // Underflow ì¶œë ¥ í›„ í”„ë¡œê·¸ë¨ ì¢…ë£Œ
 
 	return 0;
 }
