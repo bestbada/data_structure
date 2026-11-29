@@ -90,7 +90,7 @@ tree* deleteTreeNode(tree* t, int data)
 	tree* temp;
 	if (t == NULL)
 	{
-		printf("ÇØ´ç °ªÀº Á¸ÀçÇÏÁö ¾ÊÀ½");
+		printf("í•´ë‹¹ ê°’ì€ ì¡´ìž¬í•˜ì§€ ì•ŠìŒ");
 		return NULL;
 	}
 	else if (t->value == data)
